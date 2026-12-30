@@ -1,0 +1,17 @@
+PORTFOLIO MEDIA GUIDE
+
+PHOTOS (add your own real project photographs):
+public/images/drone-project.jpg
+public/images/accident-project.jpg
+public/images/health-project.jpg
+
+VIDEOS (MP4):
+public/videos/drone-demo.mp4
+public/videos/accident-demo.mp4
+public/videos/health-demo.mp4
+
+Click Watch demo in the Projects section to play videos inside the portfolio.
+Recommended: MP4 with H.264 video + AAC audio. Use compressed files.
+
+The contact form currently opens the visitor's email app. A direct backend
+submission will be added in a later phase.
